@@ -7,6 +7,15 @@ def func7(array: np.ndarray) -> None:
     print(f"Главная диагональ: {array.diagonal()}")
     print(f"Побочная диагональ: {np.fliplr(array).diagonal()}")
 
+
+def func15(array: np.ndarray) -> np.ndarray:
+    last_string = array[-1]
+    for string in range(array.shape[0] - 1):
+        array[string] -= last_string
+
+    return array
+
+
 def menu(index: int=0) -> int:
     match index:
         case 0:
