@@ -9,6 +9,21 @@ def menu(index: int=0) -> int:
 
             while True:
                 user_input = input()
+
+                if user_input in "12345":
+                    return int(user_input)
+                else:
+                    print("Введите номер пункта")
+        case 4:
+            print("""1. Первая функция
+2. Вторая функция
+3. Третья функция
+4. Четвертая функция
+5. Пятая функция""")
+
+            while True:
+                user_input = input()
+
                 if user_input in "12345":
                     return int(user_input)
                 else:
