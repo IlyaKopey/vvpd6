@@ -14,6 +14,18 @@ def menu(index: int=0) -> int:
                     return int(user_input)
                 else:
                     print("Введите номер пункта")
+        case 2:
+            print("""1. Создать массив вручную
+2. Создать массив автоматически
+3. Назад""")
+
+            while True:
+                user_input = input()
+
+                if user_input in "123":
+                    return int(user_input)
+                else:
+                    print("Введите номер пункта")
         case 4:
             print("""1. Первая функция
 2. Вторая функция
