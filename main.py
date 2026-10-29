@@ -49,7 +49,7 @@ def menu(index: int=0) -> int:
             while True:
                 user_input = input()
 
-                if user_input in "12345":
+                if user_input and user_input in "12345":
                     return int(user_input)
                 else:
                     print("Введите номер пункта")
@@ -61,7 +61,7 @@ def menu(index: int=0) -> int:
             while True:
                 user_input = input()
 
-                if user_input in "123":
+                if user_input and user_input in "123":
                     return int(user_input)
                 else:
                     print("Введите номер пункта")
@@ -75,7 +75,7 @@ def menu(index: int=0) -> int:
             while True:
                 user_input = input()
 
-                if user_input in "12345":
+                if user_input and user_input in "12345":
                     return int(user_input)
                 else:
                     print("Введите номер пункта")
@@ -85,7 +85,7 @@ def menu(index: int=0) -> int:
             while True:
                 user_input = input()
 
-                if user_input in "1":
+                if user_input and user_input in "1":
                     return int(user_input)
                 else:
                      print("Введите номер пункта")
