@@ -16,6 +16,10 @@ def func15(array: np.ndarray) -> np.ndarray:
     return array
 
 
+def func17(array: np.ndarray) -> np.ndarray:
+    return np.sort(array, axis=0)
+
+
 def menu(index: int=0) -> int:
     match index:
         case 0:
