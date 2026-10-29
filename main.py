@@ -1,1 +1,93 @@
+import random as rnd
 
+import numpy as np
+
+
+def menu(index: int=0) -> int:
+    match index:
+        case 0:
+            print("""1. Ввод размера массива
+2. Создание массива
+3. Просмотр созданного массива
+4. Выполнение функций
+5. Выход""")
+
+            while True:
+                user_input = input()
+
+                if user_input in "12345":
+                    return int(user_input)
+                else:
+                    print("Введите номер пункта")
+        case 2:
+            print("""1. Создать массив вручную
+2. Создать массив автоматически
+3. Назад""")
+
+            while True:
+                user_input = input()
+
+                if user_input in "123":
+                    return int(user_input)
+                else:
+                    print("Введите номер пункта")
+        case 4:
+            print("""1. Первая функция
+2. Вторая функция
+3. Третья функция
+4. Четвертая функция
+5. Пятая функция""")
+
+            while True:
+                user_input = input()
+
+                if user_input in "12345":
+                    return int(user_input)
+                else:
+                    print("Введите номер пункта")
+
+
+def main() -> None:
+    stoped = False
+    array = np.empty((2, 2))
+
+    while not stoped:
+        match menu():
+            case 1:
+                print("Введите количество элементов по высоте и ширине двумерного массива")
+                m, n = [int(x) for x in input().split()]
+
+                array = np.empty((m, n))
+            case 2:
+                match menu(2):
+                    case 1:
+                        for y in range(array.shape[0]):
+                            for x in range(array.shape[1]):
+                                print(f"Элемент будет записан под индексом {y} {x}")
+                                array[y, x] = int(input())
+                    case 2:
+                        for y in range(array.shape[0]):
+                            for x in range(array.shape[1]):
+                                array[y, x] = rnd.randint(0, 100)
+                    case 3:
+                        continue
+            case 3:
+                print(array)
+            case 4:
+                match menu(4):
+                    case 1:
+                        print("заглушка")
+                    case 2:
+                        print("заглушка")
+                    case 3:
+                        print("заглушка")
+                    case 4:
+                        print("заглушка")
+                    case 5:
+                        continue
+            case 5:
+                stoped = True
+
+
+if __name__ == "__main__":
+    main()
