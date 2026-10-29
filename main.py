@@ -26,6 +26,17 @@ def func27(array: np.ndarray) -> np.ndarray:
     return np.delete(array, max_col_index, axis=1)
 
 
+def func29(array: np.ndarray) -> np.ndarray:
+    first_string_sum = sum(array[0])
+
+    for y in range(array.shape[0]):
+        for x in range(array.shape[1]):
+            array[y, x] = max(array[y, x], first_string_sum)
+
+    return array
+
+
+
 def menu(index: int=0) -> int:
     match index:
         case 0:
