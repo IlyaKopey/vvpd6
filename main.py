@@ -129,12 +129,9 @@ def main() -> None:
                         print(func27(array))
                     case 5:
                         print(func29(array))
-
-                print("1. Назад")
-                if input() == "1":
-                    continue
-                else:
-                    print("Введите номер пункта")
+                match menu(41):
+                    case 1:
+                        continue
             case 5:
                 stoped = True
 
