@@ -1,3 +1,6 @@
+import numpy as np
+
+
 def menu(index: int=0) -> int:
     match index:
         case 0:
@@ -44,11 +47,15 @@ def menu(index: int=0) -> int:
 
 def main() -> None:
     stoped = False
+    array = np.empty((2, 2))
 
     while not stoped:
         match menu():
             case 1:
-                print("заглушка")
+                print("Введите количество элементов по высоте и ширине двумерного массива")
+                m, n = [int(x) for x in input().split()]
+
+                array = np.empty((m, n))
             case 2:
                 match menu(2):
                     case 1:
