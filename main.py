@@ -20,6 +20,12 @@ def func17(array: np.ndarray) -> np.ndarray:
     return np.sort(array, axis=0)
 
 
+def func27(array: np.ndarray) -> np.ndarray:
+    max_col_index = np.argmax(array.max(axis=0))
+
+    return np.delete(array, max_col_index, axis=1)
+
+
 def menu(index: int=0) -> int:
     match index:
         case 0:
