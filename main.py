@@ -3,6 +3,40 @@ import random as rnd
 import numpy as np
 
 
+def func7(array: np.ndarray) -> None:
+    print(f"Главная диагональ: {array.diagonal()}")
+    print(f"Побочная диагональ: {np.fliplr(array).diagonal()}")
+
+
+def func15(array: np.ndarray) -> np.ndarray:
+    last_string = array[-1]
+    for string in range(array.shape[0] - 1):
+        array[string] -= last_string
+
+    return array
+
+
+def func17(array: np.ndarray) -> np.ndarray:
+    return np.sort(array, axis=0)
+
+
+def func27(array: np.ndarray) -> np.ndarray:
+    max_col_index = np.argmax(array.max(axis=0))
+
+    return np.delete(array, max_col_index, axis=1)
+
+
+def func29(array: np.ndarray) -> np.ndarray:
+    first_string_sum = sum(array[0])
+
+    for y in range(array.shape[0]):
+        for x in range(array.shape[1]):
+            array[y, x] = max(array[y, x], first_string_sum)
+
+    return array
+
+
+
 def menu(index: int=0) -> int:
     match index:
         case 0:
@@ -76,15 +110,21 @@ def main() -> None:
             case 4:
                 match menu(4):
                     case 1:
-                        print("заглушка")
+                        func7(array)
                     case 2:
-                        print("заглушка")
+                        print(func15(array))
                     case 3:
-                        print("заглушка")
+                        print(func17(array))
                     case 4:
-                        print("заглушка")
+                        print(func27(array))
                     case 5:
-                        continue
+                        print(func29(array))
+
+                print("1. Назад")
+                if input() == "1":
+                    continue
+                else:
+                    print("Введите номер пункта")
             case 5:
                 stoped = True
 
