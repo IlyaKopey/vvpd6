@@ -28,3 +28,13 @@ def menu(index: int=0) -> int:
                     return int(user_input)
                 else:
                     print("Введите номер пункта")
+        case 41:
+            print("1. Назад")
+
+            while True:
+                 user_input = input()
+
+                 if user_input in "1":
+                     return int(user_input)
+                 else:
+                     print("Введите номер пункта")
