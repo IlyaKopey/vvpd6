@@ -3,6 +3,10 @@ import random as rnd
 import numpy as np
 
 
+def func7(array: np.ndarray) -> None:
+    print(f"Главная диагональ: {array.diagonal()}")
+    print(f"Побочная диагональ: {np.fliplr(array).diagonal()}")
+
 def menu(index: int=0) -> int:
     match index:
         case 0:
