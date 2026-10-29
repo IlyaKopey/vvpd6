@@ -110,15 +110,21 @@ def main() -> None:
             case 4:
                 match menu(4):
                     case 1:
-                        print("заглушка")
+                        func7(array)
                     case 2:
-                        print("заглушка")
+                        print(func15(array))
                     case 3:
-                        print("заглушка")
+                        print(func17(array))
                     case 4:
-                        print("заглушка")
+                        print(func27(array))
                     case 5:
-                        continue
+                        print(func29(array))
+
+                print("1. Назад")
+                if input() == "1":
+                    continue
+                else:
+                    print("Введите номер пункта")
             case 5:
                 stoped = True
 
