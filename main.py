@@ -1,3 +1,5 @@
+import random as rnd
+
 import numpy as np
 
 
@@ -59,9 +61,14 @@ def main() -> None:
             case 2:
                 match menu(2):
                     case 1:
-                        print("заглушка")
+                        for y in range(array.shape[0]):
+                            for x in range(array.shape[1]):
+                                print(f"Элемент будет записан под индексом {y}{x}")
+                                array[y, x] = int(input())
                     case 2:
-                        print("заглушка")
+                        for y in range(array.shape[0]):
+                            for x in range(array.shape[1]):
+                                array[y, x] = rnd.randint(0, 100)
                     case 3:
                         continue
             case 3:
