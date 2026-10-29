@@ -72,7 +72,7 @@ def main() -> None:
                     case 3:
                         continue
             case 3:
-                print("заглушка")
+                print(array)
             case 4:
                 match menu(4):
                     case 1:
