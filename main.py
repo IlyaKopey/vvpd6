@@ -40,3 +40,40 @@ def menu(index: int=0) -> int:
                     return int(user_input)
                 else:
                     print("Введите номер пункта")
+
+
+def main() -> None:
+    stoped = False
+
+    while not stoped:
+        match menu():
+            case 1:
+                print("заглушка")
+            case 2:
+                match menu(2):
+                    case 1:
+                        print("заглушка")
+                    case 2:
+                        print("заглушка")
+                    case 3:
+                        continue
+            case 3:
+                print("заглушка")
+            case 4:
+                match menu(4):
+                    case 1:
+                        print("заглушка")
+                    case 2:
+                        print("заглушка")
+                    case 3:
+                        print("заглушка")
+                    case 4:
+                        print("заглушка")
+                    case 5:
+                        continue
+            case 5:
+                stoped = True
+
+
+if __name__ == "__main__":
+    main()
