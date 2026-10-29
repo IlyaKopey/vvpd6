@@ -63,7 +63,7 @@ def main() -> None:
                     case 1:
                         for y in range(array.shape[0]):
                             for x in range(array.shape[1]):
-                                print(f"Элемент будет записан под индексом {y}{x}")
+                                print(f"Элемент будет записан под индексом {y} {x}")
                                 array[y, x] = int(input())
                     case 2:
                         for y in range(array.shape[0]):
