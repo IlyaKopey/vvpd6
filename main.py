@@ -73,7 +73,7 @@ def menu(index: int = 0) -> int:
             while True:
                 user_input = input()
 
-                if user_input and user_input in "12345":
+                if user_input in {"1", "2", "3", "4", "5"}:
                     return int(user_input)
                 else:
                     print("Введите номер пункта")
@@ -90,10 +90,10 @@ def menu(index: int = 0) -> int:
 
 
 def main() -> None:
-    stoped = False
+    stopped = False
     array = np.empty((2, 2))
 
-    while not stoped:
+    while not stopped:
         match menu():
             case 1:
                 print("Введите количество элементов по высоте и "
@@ -133,7 +133,7 @@ def main() -> None:
                     case 1:
                         continue
             case 5:
-                stoped = True
+                stopped = True
 
 
 if __name__ == "__main__":
