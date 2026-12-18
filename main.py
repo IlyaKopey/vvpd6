@@ -1,5 +1,4 @@
 import random as rnd
-
 import numpy as np
 
 
@@ -34,7 +33,6 @@ def func29(array: np.ndarray) -> np.ndarray:
             array[y, x] = max(array[y, x], first_string_sum)
 
     return array
-
 
 
 def menu(index: int=0) -> int:
