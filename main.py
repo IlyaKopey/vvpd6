@@ -96,7 +96,8 @@ def main() -> None:
     while not stoped:
         match menu():
             case 1:
-                print("Введите количество элементов по высоте и ширине двумерного массива")
+                print("Введите количество элементов по высоте и "
+                      "ширине двумерного массива") 
                 m, n = [int(x) for x in input().split()]
 
                 array = np.empty((m, n))
@@ -105,7 +106,8 @@ def main() -> None:
                     case 1:
                         for y in range(array.shape[0]):
                             for x in range(array.shape[1]):
-                                print(f"Элемент будет записан под индексом {y} {x}")
+                                print(f"Элемент будет записан "
+                                      f"под индексом {y} {x}")
                                 array[y, x] = int(input())
                     case 2:
                         for y in range(array.shape[0]):
