@@ -35,7 +35,7 @@ def func29(array: np.ndarray) -> np.ndarray:
     return array
 
 
-def menu(index: int=0) -> int:
+def menu(index: int = 0) -> int:
     match index:
         case 0:
             print("""1. Ввод размера массива
@@ -86,7 +86,7 @@ def menu(index: int=0) -> int:
                 if user_input and user_input in "1":
                     return int(user_input)
                 else:
-                     print("Введите номер пункта")
+                    print("Введите номер пункта")
 
 
 def main() -> None:
